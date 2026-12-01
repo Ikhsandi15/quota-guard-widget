@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">QuotaGuard</string>
+    <string name="widget_description">Pantau kuota data dan indikator keamanan HP</string>
+</resources>
